@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p assets/images assets/icons)",
+      "Bash(touch assets/images/.gitkeep assets/icons/.gitkeep)",
+      "Read(//c/Program Files/Android/Android Studio/**)",
+      "Read(//c/Program Files/Android/Android Studio1/**)",
+      "Read(//c/Program Files/**)",
+      "Bash(flutter config *)",
+      "Bash(where java *)",
+      "Read(//c/Users/Disant/**)",
+      "Bash(flutter doctor *)",
+      "Bash(yes)",
+      "Bash(flutter pub *)",
+      "Bash(flutter analyze *)",
+      "PowerShell(Get-Volume *)",
+      "PowerShell(Get-Partition *)"
+    ]
+  }
+}
